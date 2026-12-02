@@ -82,3 +82,10 @@ Explore the [public resource library](../public-resources/README.md) for ten pra
 ---
 
 This public repository is an approved information and link directory, not an operational source-code repository. Do not submit client records, ID or property ownership documents, financial details, private partner arrangements or confidential materials through public issues. Last public-link review: 23 November 2026.
+
+## Press and media reference
+
+- [Public media kit](https://gitlab.com/GlobalExpat/gitlab-profile/-/blob/main/public-resources/press/2026-12-02-media-kit.md)
+- [Dated source archive — 2 December 2026](https://github.com/GlobalExpat/.github/blob/main/public-resources/press/2026-12-02-media-kit.md)
+
+Historical sources are dated references, not evidence of a current partnership or endorsement.
