@@ -1,0 +1,4 @@
+# Property offer version-control worksheet
+5 December 2026 | [Published article](https://globalexpatio.wordpress.com/2026/12/05/property-offer-version-control/)
+Synthetic example: brochure 80 sqm, later quotation 76 sqm, agreement measurement basis unclear. For each document record issue date, unit identifier, area, definition, provenance and open question. Keep each version; do not average conflicting figures or assume legal priority. Seek qualified independent local review. No actual property or recommendation.
+Source: [FCDO guidance](https://www.gov.uk/guidance/guidance-for-buying-property-abroad), 8 January 2014, reviewed 5 December 2026. WordPress publication confirmed by connector, anonymous access not confirmed.
